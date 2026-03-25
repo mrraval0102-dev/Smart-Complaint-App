@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Shield outline with gradient effect -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30L30,40v20c0,14.9 10.3,28.8 24,32.4c13.7,-3.6 24,-17.5 24,-32.4V40L54,30z" />
+    
+    <!-- Shield inner -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M54,35L35,43v17c0,11.9 8.2,23 19,25.9c10.8,-2.9 19,-14 19,-25.9V43L54,35z" />
+    
+    <!-- Exclamation mark - line -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,46h6v20h-6z" />
+    
+    <!-- Exclamation mark - dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,72m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+</vector>

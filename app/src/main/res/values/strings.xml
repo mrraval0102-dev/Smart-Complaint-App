@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">Smart Complaint App</string>
+    <string name="app_name_display">Smart Complaint</string>
+    <string name="app_logo">App Logo</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="login_button">Login</string>
+    <string name="register_link">Don\'t have an account? Register</string>
+    
+    <!-- Register Screen -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Sign up to get started</string>
+    <string name="register_button">Register</string>
+    <string name="login_link">Already have an account? Login</string>
+    
+    <!-- Input Fields -->
+    <string name="name_hint">Full Name</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="complaint_title_hint">Complaint Title</string>
+    <string name="complaint_description_hint">Describe your complaint</string>
+    
+    <!-- Home Screen -->
+    <string name="no_complaints">No complaints yet</string>
+    <string name="complaint_image">Complaint Image</string>
+    
+    <!-- Add Complaint Screen -->
+    <string name="add_complaint_title">New Complaint</string>
+    <string name="select_image">Select Image</string>
+    <string name="selected_image">Selected Image</string>
+    <string name="submit_complaint">Submit Complaint</string>
+    
+    <!-- Complaint Detail Screen -->
+    <string name="description_label">Description</string>
+    
+    <!-- Profile Screen -->
+    <string name="user_avatar">User Avatar</string>
+    <string name="logout">Logout</string>
+    <string name="logout_confirmation_title">Logout</string>
+    <string name="logout_confirmation_message">Are you sure you want to logout?</string>
+    <string name="logout_confirm">Yes, Logout</string>
+    <string name="logout_cancel">Cancel</string>
+    <string name="error_load_profile">Failed to load profile data</string>
+    <string name="theme_settings">Theme Settings</string>
+    <string name="select_theme">Select Theme</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_dark">Dark Mode</string>
+    <string name="theme_system">System Default</string>
+    <string name="current_theme">Current Theme: %s</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_add_complaint">Add</string>
+    <string name="nav_notifications">Alerts</string>
+    <string name="nav_profile">Profile</string>
+    
+    <!-- Error Messages -->
+    <string name="error_network">Network error. Please check your connection</string>
+    <string name="error_generic">Something went wrong. Please try again</string>
+    <string name="error_auth_failed">Authentication failed</string>
+    <string name="error_email_exists">Email already in use</string>
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    <string name="error_upload_failed">Failed to upload image</string>
+    <string name="error_submit_failed">Failed to submit complaint</string>
+    
+    <!-- Success Messages -->
+    <string name="success_login">Login successful</string>
+    <string name="success_register">Registration successful</string>
+    <string name="success_complaint_submitted">Complaint submitted successfully</string>
+    <string name="success_logout">Logged out successfully</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "459656436297",
+    "project_id": "freelancer-03",
+    "storage_bucket": "freelancer-03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459656436297:android:b830d438bfc346cfcd3d98",
+        "android_client_info": {
+          "package_name": "com.example.freelancer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9QBlzlHW_QIAgzPVlUHQSyGtVQYAROKA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
